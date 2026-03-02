@@ -28,4 +28,4 @@ public class OOPSBannerApp {
         // Line 7
         System.out.println("  *****   " + "  *****   " + " *        " + " ******  ");
     }
-}
+} 
